@@ -1,4 +1,4 @@
-# Phishing Email Triage Portfolio
+# Phishing Email Triage 
 
 Hands-on phishing email triage — six real phishing/spam emails worked end to
 end the way a SOC analyst handles a reported message: header analysis,
